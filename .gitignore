@@ -1,0 +1,11 @@
+Film/Frames/
+Film/Encoded/
+Film/Overlays/
+Film/*.wav
+Film/*.log
+Film/*.blend
+Film/*.partial.mp4
+Checkpoints/
+*.blend1
+*.blend2
+__pycache__/

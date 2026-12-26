@@ -1,3 +1,50 @@
-# PRINCE GIGA EV
+# PRINCE GIGA EV — MASTER
 
-Publication is being prepared. The verified model and evidence are not yet uploaded. Please check back when this README is replaced by the complete project.
+**Intelligent Electric Vehicle Manufacturing Campus**  
+Original academic Blender engineering concept by **Prince Kumar**, Electrical Engineering, Sandip University, Nashik.
+
+![Campus concept cutaway](Renders/01_Campus_Cutaway.jpg)
+
+## Overview
+
+An editable native Blender 3D concept showing an integrated EV manufacturing campus, battery pack module/BMS/cooling layout, articulated robot cells, conveyor mechanics and a body-marriage fixture, original EV body, AMR routes, warehouse, industrial safety zoning, administration/control office, transformers, BESS and solar canopy.
+
+The project is an **educational geometric visualization**. It is not a deployed digital twin, actual production equipment, physical PLC integration, manufacturing certification, electrical/structural design, validated robot collision model, or real factory footage. Generic workers and machinery are modeled, not actual employees or brand equipment. No production or certified safety performance is claimed.
+
+## Open the one native MASTER
+
+1. Clone/download this repository.
+2. Open [PRINCE_GIGA_EV_MASTER.blend](PRINCE_GIGA_EV_MASTER.blend) with Blender 5.3.1 or a compatible version.
+3. Press Space to play the native 720-frame choreography (24fps timeline); Numpad 0 for active camera. The optional main hall shell and administration roof/facade collections may be toggled for exterior/interior review.
+4. No external linked textures, paid add-ons, vendor assets, PLC/physical connection or private credentials are required by the self-contained master.
+
+Verified native file SHA-256: `f2640b989aed82d326eeb0f43bb6decb19aa42e10d94de1b51a94e4a3d574d56`.
+
+## Implemented concept and actual verification
+
+- 7,414 persisted scene objects, 154 animation actions, eight six-axis robot chains.
+- 4 native AMRs; analytic 59.683m marked one-way circuit, nominal 0.85m/s travel and tangent turns.
+- 2,880 sampled AMR positions, 217 selected static modeled obstacle envelopes, no overlap in these samples, minimum conservative body-envelope clearance approximately 0.325m; not a general navigation or collision certification.
+- Four generic modeled PPE figures on a separated path; 120 sampled worker-position frames, 7.4m minimum center spacing and approximately 0.8m/s sampled speed. Not biomechanical/safety validation.
+- Battery pack cutaway, BMS and cooling concept, conveyors/rollers, vehicle marriage fixture, warehouse rack braces/pallet runners and separate 15×13m administration concept.
+- Two conceptual oil-style transformers, radiator headers, conservator, insulated bushings, no ratings or electrical system verification.
+- 14 retained/new feature checks and 8 articulated chain hierarchies verified after native reopen; see [native QA](Evidence/Native_Concept_Verification.json).
+
+## Genuine native renders
+
+Rendered in Blender at 1920×1080; 1280×720 optimized JPEG review copies are provided for accessible browsing. Retained_ files are authentic earlier camera stills of unchanged assembly subsystems, before the office/safety additions; the MASTER is the current authoritative model.
+
+| Campus | Administration | Energy |
+|---|---|---|
+| ![Campus](Renders/01_Campus_Cutaway.jpg) | ![Office](Renders/03_Administration_Interior.jpg) | ![Transformer](Renders/04_Transformer_Detail.jpg) |
+| ![AMR](Renders/06_AMR_Route.jpg) | ![Warehouse](Renders/05_Warehouse_Safety.jpg) | ![EV](Renders/Retained_03_EV_Hero.jpg) |
+
+## Source and reproducibility
+
+The canonical .blend is a self-contained editable deliverable. Scripts contains the original concept geometry construction/refinement research scripts (historical internal filenames refer to build checkpoints, not separate published model releases), native geometry verification. Paths have been normalized to the checked out repository root where applicable. The staged iterative scripts originally depended on intermediate local checkpoints that are not published. **No clean from-scratch exact build of all historical stages is claimed.** For the finished model, use the native MASTER as the verified restore point.
+
+All source models are original authored geometry for this concept; no vendor assets, personal data, credentials, cinematic videos, obsolete native checkpoints or unrelated work are included. The editable MASTER is the only model publication.
+
+## License
+
+Original authored code: [MIT](LICENSE). Original rendered artwork and native model: [CC BY 4.0](ARTWORK_LICENSE.md), excluding personal identity, third-party trademarks and third-party software/fonts. No endorsement or implied industrial certification. Blender/FFmpeg and other dependencies retain their own licenses.

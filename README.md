@@ -56,4 +56,10 @@ Original authored code: [MIT](LICENSE). Original rendered artwork and native mod
 - [Markdown technical SOP](Documentation/PRINCE_GIGA_EV_README_SOP.md) — all 12 sections with documented limitations.
 - [Engineering presentation (PPTX)](Documentation/PRINCE_GIGA_EV_Engineering_Presentation.pptx) — 11 editable slides, authentic render assets and historical native QA evidence.
 
-These documents derive from the original public source revision [8f320e7](https://github.com/iamprince3/PRINCE-GIGA-EV/commit/8f320e76c050cb496f717bc9f8092dd86a447557). They do not claim fresh Blender execution, real factory operations, live PLC integration, safety certification, or a published recording.
+These documents derive from the original public source revision [8f320e7](https://github.com/iamprince3/PRINCE-GIGA-EV/commit/8f320e76c050cb496f717bc9f8092dd86a447557). They do not claim fresh Blender execution, real factory operations, live PLC integration or safety certification.
+
+## Actual 120-second walkthrough
+
+[Watch or download the original-model screen recording](https://github.com/iamprince3/PRINCE-GIGA-EV/releases/tag/actual-walkthrough-2026-12-26) · [Download MP4](https://github.com/iamprince3/PRINCE-GIGA-EV/releases/download/actual-walkthrough-2026-12-26/PRINCE_GIGA_EV_Actual_Walkthrough_120s_720p.mp4).
+
+Prince Kumar's actual screen recording was edited into this 120-second 720p walkthrough of the native Blender model. It is an academic CGI concept, not physical factory footage. The uploaded release asset has 18,303,438 bytes and SHA-256 `e9d391b63bd3e708012502975bbaa7a6243a59d6fd0bf4f576e67b670a30accc`.

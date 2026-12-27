@@ -1,126 +1,142 @@
 {
   ".gitignore": {
-    "sha256": "ac5ffb3661616ff6630a63964c03918610875bc3cfc0731492979dadc11d3428",
-    "bytes": 151
+    "bytes": 151,
+    "sha256": "ac5ffb3661616ff6630a63964c03918610875bc3cfc0731492979dadc11d3428"
   },
   "ARTWORK_LICENSE.md": {
-    "sha256": "171c9be4a4bb3b27dabf45dccba8e90419807fa63103d919c330d8e26255e430",
-    "bytes": 687
+    "bytes": 687,
+    "sha256": "171c9be4a4bb3b27dabf45dccba8e90419807fa63103d919c330d8e26255e430"
   },
-  "LICENSE": {
-    "sha256": "c6d2de618ec1218251dfd34b67bcc0b2dba725e7cd10eb695df5e37fce67ce74",
-    "bytes": 1239
+  "Documentation/PRINCE_GIGA_EV_Engineering_Presentation.pptx": {
+    "bytes": 1611580,
+    "sha256": "22ef71dc7ae9c98b744389a262c8d4a5284fcb4dcfb136427f06126c3988c1e1"
   },
-  "PRINCE_GIGA_EV_MASTER.blend": {
-    "sha256": "f2640b989aed82d326eeb0f43bb6decb19aa42e10d94de1b51a94e4a3d574d56",
-    "bytes": 1409578
+  "Documentation/PRINCE_GIGA_EV_README_SOP.md": {
+    "bytes": 7806,
+    "sha256": "935a8436bc38c958a4d62b2df5da55678bc2eec4495c4985e59939616f5e91bd"
   },
-  "README.md": {
-    "sha256": "0d304a84f8b6895ca9559fb7698350376284954e95a9dc9080a54d8d4d521bc4",
-    "bytes": 4708
+  "Documentation/PRINCE_GIGA_EV_Technical_Report_and_SOP.docx": {
+    "bytes": 1075387,
+    "sha256": "e2aa0ebcdbf346f4f4dd26d0f968b89832ddfd78ca8faf85940a2fde2f05728b"
   },
-  "RESTORE.md": {
-    "sha256": "b148f967d32f96f3aa6a6618df0806ca2e07d0dd622ea532c9a68c3e1b010403",
-    "bytes": 1638
+  "Documentation/PRINCE_GIGA_EV_Technical_Report_and_SOP.pdf": {
+    "bytes": 1229105,
+    "sha256": "5c3d923174a2ea77a120498bb6cf5270feca9845aafe9b3b6bcfed8686ba6053"
   },
   "Evidence/Native_Concept_Verification.json": {
-    "sha256": "0ed3d6dba0ebb7183d99692d6745f3ff5d8952360f45f32a7090933f28c34dd6",
-    "bytes": 1650
+    "bytes": 1650,
+    "sha256": "0ed3d6dba0ebb7183d99692d6745f3ff5d8952360f45f32a7090933f28c34dd6"
+  },
+  "LICENSE": {
+    "bytes": 1239,
+    "sha256": "c6d2de618ec1218251dfd34b67bcc0b2dba725e7cd10eb695df5e37fce67ce74"
+  },
+  "PRINCE_GIGA_EV_MASTER.blend": {
+    "bytes": 1409578,
+    "sha256": "f2640b989aed82d326eeb0f43bb6decb19aa42e10d94de1b51a94e4a3d574d56"
+  },
+  "README.md": {
+    "bytes": 5680,
+    "sha256": "2bf3ec31b05d50c6cc96df701273534f60119b03eb3ea877cab2dfa389810f4b"
+  },
+  "RESTORE.md": {
+    "bytes": 1638,
+    "sha256": "b148f967d32f96f3aa6a6618df0806ca2e07d0dd622ea532c9a68c3e1b010403"
   },
   "Renders/01_Campus_Cutaway.jpg": {
-    "sha256": "eda50ea738e8e48b29f00e796b3065140d07c6f43280362d4bb2cd4257661e23",
-    "bytes": 107790
+    "bytes": 107790,
+    "sha256": "eda50ea738e8e48b29f00e796b3065140d07c6f43280362d4bb2cd4257661e23"
   },
   "Renders/02_Administration_Exterior.jpg": {
-    "sha256": "013497c5b0c2a051c2d308d2f67437c9bdcb138a71252c63d0c858e3390927a6",
-    "bytes": 61095
+    "bytes": 61095,
+    "sha256": "013497c5b0c2a051c2d308d2f67437c9bdcb138a71252c63d0c858e3390927a6"
   },
   "Renders/03_Administration_Interior.jpg": {
-    "sha256": "e89fa68c0765166e610e20ec0dbf63bb8adacf3104a227f60357c75ec3ad4b00",
-    "bytes": 89010
+    "bytes": 89010,
+    "sha256": "e89fa68c0765166e610e20ec0dbf63bb8adacf3104a227f60357c75ec3ad4b00"
   },
   "Renders/04_Transformer_Detail.jpg": {
-    "sha256": "8ae4730848c1ec93925a40a6c93aa6bc7cb7aa176e5726bcd39cd4e4a8e0beaa",
-    "bytes": 165765
+    "bytes": 165765,
+    "sha256": "8ae4730848c1ec93925a40a6c93aa6bc7cb7aa176e5726bcd39cd4e4a8e0beaa"
   },
   "Renders/05_Warehouse_Safety.jpg": {
-    "sha256": "aceb13fc61dfb01d53266320edb3dfc031369ebb45a1c5fb74359d8d83526ae0",
-    "bytes": 185601
+    "bytes": 185601,
+    "sha256": "aceb13fc61dfb01d53266320edb3dfc031369ebb45a1c5fb74359d8d83526ae0"
   },
   "Renders/06_AMR_Route.jpg": {
-    "sha256": "256899c695f041803b24d5b5691daa62760d8c7353c9f07355add67cf3b2a98a",
-    "bytes": 122398
+    "bytes": 122398,
+    "sha256": "256899c695f041803b24d5b5691daa62760d8c7353c9f07355add67cf3b2a98a"
   },
   "Renders/07_PPE_Staff.jpg": {
-    "sha256": "f9e61f026e01a8ea6f7f6e1dd8898f8f070349a7a2ab4836e85344434e75c011",
-    "bytes": 122609
+    "bytes": 122609,
+    "sha256": "f9e61f026e01a8ea6f7f6e1dd8898f8f070349a7a2ab4836e85344434e75c011"
   },
   "Renders/Retained_03_EV_Hero.jpg": {
-    "sha256": "59984a2d76243da0085c149c9c45182dd79cfa6ce552eec6b1a56e58ad6e8d88",
-    "bytes": 122950
+    "bytes": 122950,
+    "sha256": "59984a2d76243da0085c149c9c45182dd79cfa6ce552eec6b1a56e58ad6e8d88"
   },
   "Renders/Retained_04_Battery_Pack.jpg": {
-    "sha256": "76eabbc57bc6b35e4e6fbdc2d46fb951ca0034eb4909b613c72052abe2c367b9",
-    "bytes": 225253
+    "bytes": 225253,
+    "sha256": "76eabbc57bc6b35e4e6fbdc2d46fb951ca0034eb4909b613c72052abe2c367b9"
   },
   "Renders/Retained_05_Body_Marriage.jpg": {
-    "sha256": "e793296b646b49f409b3cb32417cc1b55b193a345706459e8810d1867f064393",
-    "bytes": 150788
+    "bytes": 150788,
+    "sha256": "e793296b646b49f409b3cb32417cc1b55b193a345706459e8810d1867f064393"
   },
   "Renders/Retained_06_Robot_Conveyor.jpg": {
-    "sha256": "a93648780a536a6102ec2a04d42a0adda7d5076eee7de77be42809e0be689741",
-    "bytes": 193723
+    "bytes": 193723,
+    "sha256": "a93648780a536a6102ec2a04d42a0adda7d5076eee7de77be42809e0be689741"
   },
   "Scripts/Add_Final_Native_VFX.py": {
-    "sha256": "2a2398a02d7a4e4978f3dec04407fcfd0943cadbc73cba204d3d8d83e2dcab5a",
-    "bytes": 1914
+    "bytes": 1914,
+    "sha256": "2a2398a02d7a4e4978f3dec04407fcfd0943cadbc73cba204d3d8d83e2dcab5a"
   },
   "Scripts/Brand_And_Polish_PINKS_V4.py": {
-    "sha256": "dd8e97b51405a9f185f59a2e633912ef723cf3b89ec6761bf0ce8a510e802106",
-    "bytes": 5381
+    "bytes": 5381,
+    "sha256": "dd8e97b51405a9f185f59a2e633912ef723cf3b89ec6761bf0ce8a510e802106"
   },
   "Scripts/Build_EV_Gigafactory.py": {
-    "sha256": "d3175b2a1fa488c53f3d1f017a0880fe20ae87d5f202bfb7cb1fd75d49283ea2",
-    "bytes": 29451
+    "bytes": 29451,
+    "sha256": "d3175b2a1fa488c53f3d1f017a0880fe20ae87d5f202bfb7cb1fd75d49283ea2"
   },
   "Scripts/Build_PRINCE_GIGA_EV_V5.py": {
-    "sha256": "a93552a0dc3fd70ed70ed62cbf950df825630987235aba953d02abcbfa22e6b8",
-    "bytes": 18393
+    "bytes": 18393,
+    "sha256": "a93552a0dc3fd70ed70ed62cbf950df825630987235aba953d02abcbfa22e6b8"
   },
   "Scripts/Consolidate_MASTER.py": {
-    "sha256": "c6cab9a858dc02a34122fd189579f5f638ec7b2b0b10db7e26dcf8c08e3a0328",
-    "bytes": 6600
+    "bytes": 6600,
+    "sha256": "c6cab9a858dc02a34122fd189579f5f638ec7b2b0b10db7e26dcf8c08e3a0328"
   },
   "Scripts/Final_PRINCE_GIGA_EV_Brand.py": {
-    "sha256": "37fd066be0b87715fca42a9fdb2a29c6d22fda4bca6ddf98346c2a3e95297809",
-    "bytes": 2945
+    "bytes": 2945,
+    "sha256": "37fd066be0b87715fca42a9fdb2a29c6d22fda4bca6ddf98346c2a3e95297809"
   },
   "Scripts/PINKS_Review_Correction.py": {
-    "sha256": "ede9e137e436ec31ece2ce06de450accad1293f49d2e6e6d58c8d1cdbffa2cd2",
-    "bytes": 8236
+    "bytes": 8236,
+    "sha256": "ede9e137e436ec31ece2ce06de450accad1293f49d2e6e6d58c8d1cdbffa2cd2"
   },
   "Scripts/Polish_EV_Industrial_V3.py": {
-    "sha256": "6573aec192eb9548281033f5aea50dece64db5ee063113a36b37311c02def837",
-    "bytes": 5856
+    "bytes": 5856,
+    "sha256": "6573aec192eb9548281033f5aea50dece64db5ee063113a36b37311c02def837"
   },
   "Scripts/Refine_EV_Industrial_V4.py": {
-    "sha256": "c7473d5ceb54951b9c8341e1d6ef071f174a874cd515d9d83fa505b6ba350a44",
-    "bytes": 25755
+    "bytes": 25755,
+    "sha256": "c7473d5ceb54951b9c8341e1d6ef071f174a874cd515d9d83fa505b6ba350a44"
   },
   "Scripts/Refine_MASTER_Safety_Office.py": {
-    "sha256": "f76b3969a4856a1fc7376360f3b1835c47d032699fab1db142245ba68aacebc5",
-    "bytes": 20135
+    "bytes": 20135,
+    "sha256": "f76b3969a4856a1fc7376360f3b1835c47d032699fab1db142245ba68aacebc5"
   },
   "Scripts/Upgrade_EV_Industrial_V2.py": {
-    "sha256": "4a7e91fdffb82878ad97008446097bdcf43d74374ebd40b6846597d94bbc899f",
-    "bytes": 13968
+    "bytes": 13968,
+    "sha256": "4a7e91fdffb82878ad97008446097bdcf43d74374ebd40b6846597d94bbc899f"
   },
   "Scripts/V5_Still_Quality_Correction.py": {
-    "sha256": "6a536ae5b72dba8eb37412d5c545b72236dedbfffbd04359c1b45bc01f3abad6",
-    "bytes": 3199
+    "bytes": 3199,
+    "sha256": "6a536ae5b72dba8eb37412d5c545b72236dedbfffbd04359c1b45bc01f3abad6"
   },
   "Scripts/Verify_MASTER_Refinement.py": {
-    "sha256": "a96eece905f9689d6b03c0e94061e0b0859ba8004c34a584791c863de9fe9067",
-    "bytes": 2231
+    "bytes": 2231,
+    "sha256": "a96eece905f9689d6b03c0e94061e0b0859ba8004c34a584791c863de9fe9067"
   }
 }

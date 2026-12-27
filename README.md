@@ -48,3 +48,12 @@ All source models are original authored geometry for this concept; no vendor ass
 ## License
 
 Original authored code: [MIT](LICENSE). Original rendered artwork and native model: [CC BY 4.0](ARTWORK_LICENSE.md), excluding personal identity, third-party trademarks and third-party software/fonts. No endorsement or implied industrial certification. Blender/FFmpeg and other dependencies retain their own licenses.
+
+## Technical documentation and presentation
+
+- [Technical Report and migration SOP (PDF)](Documentation/PRINCE_GIGA_EV_Technical_Report_and_SOP.pdf) — 7-page engineering documentation, colored architecture diagram, genuine Blender renders and new-PC restore guidance.
+- [Editable Word report](Documentation/PRINCE_GIGA_EV_Technical_Report_and_SOP.docx)
+- [Markdown technical SOP](Documentation/PRINCE_GIGA_EV_README_SOP.md) — all 12 sections with documented limitations.
+- [Engineering presentation (PPTX)](Documentation/PRINCE_GIGA_EV_Engineering_Presentation.pptx) — 11 editable slides, authentic render assets and historical native QA evidence.
+
+These documents derive from the original public source revision [8f320e7](https://github.com/iamprince3/PRINCE-GIGA-EV/commit/8f320e76c050cb496f717bc9f8092dd86a447557). They do not claim fresh Blender execution, real factory operations, live PLC integration, safety certification, or a published recording.

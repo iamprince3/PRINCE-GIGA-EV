@@ -23,6 +23,14 @@
     "bytes": 1229105,
     "sha256": "5c3d923174a2ea77a120498bb6cf5270feca9845aafe9b3b6bcfed8686ba6053"
   },
+  "Documentation/giga_ev_Corporate_Project_Presentation.pptx": {
+    "bytes": 2986489,
+    "sha256": "047db6ea7efb4e671a5f3d656630f2228ffa1546704e73f1906ab7db70698ec0"
+  },
+  "Documentation/giga_ev_Corporate_Technical_Report.pdf": {
+    "bytes": 948107,
+    "sha256": "b52404b82a0f2c61db793a29271e44d31d81d8680fb29dead54fb8a31404ba85"
+  },
   "Evidence/Native_Concept_Verification.json": {
     "bytes": 1650,
     "sha256": "0ed3d6dba0ebb7183d99692d6745f3ff5d8952360f45f32a7090933f28c34dd6"
@@ -36,8 +44,8 @@
     "sha256": "f2640b989aed82d326eeb0f43bb6decb19aa42e10d94de1b51a94e4a3d574d56"
   },
   "README.md": {
-    "bytes": 6310,
-    "sha256": "08a9229f9a22e02121e41e3459685ce9b9578d2e701350452e7d948c9708919f"
+    "bytes": 7104,
+    "sha256": "caf1f71d3f4f2846205b6efc2bae3153fcf6063b028f04897c881e20fb7349cf"
   },
   "RESTORE.md": {
     "bytes": 1638,
@@ -70,6 +78,10 @@
   "Renders/07_PPE_Staff.jpg": {
     "bytes": 122609,
     "sha256": "f9e61f026e01a8ea6f7f6e1dd8898f8f070349a7a2ab4836e85344434e75c011"
+  },
+  "Renders/Actual_Walkthrough_40s.png": {
+    "bytes": 958216,
+    "sha256": "6aafabcb8d658805d06b3cccc216492546fd2119fd5fd6cd6753298cc18ece6e"
   },
   "Renders/Retained_03_EV_Hero.jpg": {
     "bytes": 122950,

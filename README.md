@@ -63,3 +63,13 @@ These documents derive from the original public source revision [8f320e7](https:
 [Watch or download the original-model screen recording](https://github.com/iamprince3/PRINCE-GIGA-EV/releases/tag/actual-walkthrough-2026-12-26) · [Download MP4](https://github.com/iamprince3/PRINCE-GIGA-EV/releases/download/actual-walkthrough-2026-12-26/PRINCE_GIGA_EV_Actual_Walkthrough_120s_720p.mp4).
 
 Prince Kumar's actual screen recording was edited into this 120-second 720p walkthrough of the native Blender model. It is an academic CGI concept, not physical factory footage. The uploaded release asset has 18,303,438 bytes and SHA-256 `e9d391b63bd3e708012502975bbaa7a6243a59d6fd0bf4f576e67b670a30accc`.
+
+
+## Corporate documentation
+
+- [Corporate technical report (PDF)](Documentation/giga_ev_Corporate_Technical_Report.pdf) — 8 pages, original 3D model and actual walkway recording frames, design details and verification.
+- [Corporate project presentation (PPTX)](Documentation/giga_ev_Corporate_Project_Presentation.pptx) — 10 editable slides with standard native click-to-advance Fade transitions.
+
+![Original native Blender screen recording at 40 seconds](Renders/Actual_Walkthrough_40s.png)
+
+The existing [actual 120-second walkthrough release](https://github.com/iamprince3/PRINCE-GIGA-EV/releases/tag/actual-walkthrough-2026-12-26) remains the authoritative video; no duplicate video is published. The original source, README SOP, historic technical documents and renders are retained.

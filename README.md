@@ -73,3 +73,10 @@ Prince Kumar's actual screen recording was edited into this 120-second 720p walk
 ![Original native Blender screen recording at 40 seconds](Renders/Actual_Walkthrough_40s.png)
 
 The existing [actual 120-second walkthrough release](https://github.com/iamprince3/PRINCE-GIGA-EV/releases/tag/actual-walkthrough-2026-12-26) remains the authoritative video; no duplicate video is published. The original source, README SOP, historic technical documents and renders are retained.
+
+
+## Reproduction reference index
+
+Blender source and restore; model files and artwork license scope.
+
+- Restore/setup guidance: [RESTORE.md](https://github.com/iamprince3/PRINCE-GIGA-EV/blob/7619289a0d1f22aa54efa00810f1e2ffac0bcc62/RESTORE.md)
